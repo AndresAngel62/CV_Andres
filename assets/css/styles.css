@@ -1,0 +1,44 @@
+body{
+    background-color: #eef5ff;
+}
+
+.menu{
+    background-color: #87ceeb;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+.caja{
+    background-color: white;
+    border-radius: 10px;
+    padding: 20px;
+    margin: 20px 0;
+    box-shadow: 0px 4px 8px rgba(0,0,0,.15);
+}
+
+.menu .caja{
+    background-color: #bde7f7;
+}
+
+.foto{
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-bottom: 15px;
+}
+
+.proyecto{
+    border-left: 5px solid #5dade2;
+    padding-left: 15px;
+    margin-bottom: 20px;
+}
+
+.progress{
+    height: 25px;
+}
+
+.progress-bar{
+    background-color: #5dade2;
+    font-weight: bold;
+}
